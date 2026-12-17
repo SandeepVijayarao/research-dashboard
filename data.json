@@ -3,10 +3,10 @@
  "owner": "Sandeep Vijayarao",
  "goal": "Research Scientist / Engineer roles at frontier labs; graduating May 2027",
  "strategy": "Submit each paper to an A++ venue first; if rejected, cascade to the A+ fallback (one venue at a time).",
- "overall": 0.378,
- "tasks_done": 26,
+ "overall": 0.3856,
+ "tasks_done": 27,
  "tasks_total": 78,
- "open_mine": 28,
+ "open_mine": 27,
  "open_claude": 24,
  "tiers": {
   "A++": "Flagship main track (NeurIPS, ICML, ICLR, ACL, EMNLP)",
@@ -21,9 +21,9 @@
    "id": "07",
    "kind": "paper",
    "title": "GUI grounding evaluation (layout-disjoint splits)",
-   "stage": "Upgrading for A++",
-   "progress": 0.1818,
-   "done": 2,
+   "stage": "Experiments running (E1-E6)",
+   "progress": 0.2727,
+   "done": 3,
    "total": 11,
    "target": {
     "venue": "ICML 2027",
@@ -58,10 +58,6 @@
      "claude"
     ],
     [
-     "Approve model and dataset downloads (~15 GB)",
-     "me"
-    ],
-    [
      "Convert to ICML format and rewrite related work",
      "claude"
     ],
@@ -80,7 +76,8 @@
    ],
    "completed": [
     "First draft (ICLR workshop format)",
-    "Inventory existing code"
+    "Inventory existing code",
+    "Approve model and dataset downloads (~15 GB)"
    ],
    "suggestions": [
     "Strongest effect size in the portfolio; a second model family and a real-app benchmark are what move it from workshop to main track."
