@@ -1,0 +1,758 @@
+{
+ "generated": "2026-12-17",
+ "owner": "Sandeep Vijayarao",
+ "goal": "Research Scientist / Engineer roles at frontier labs; graduating May 2027",
+ "strategy": "Submit each paper to an A++ venue first; if rejected, cascade to the A+ fallback (one venue at a time).",
+ "overall": 0.3721,
+ "tasks_done": 25,
+ "tasks_total": 76,
+ "open_mine": 27,
+ "open_claude": 24,
+ "tiers": {
+  "A++": "Flagship main track (NeurIPS, ICML, ICLR, ACL, EMNLP)",
+  "A+": "Archival track at an A* venue, or emerging top venue (SIGIR Repro, Findings, NeurIPS E&D, COLM)",
+  "A": "Strong journal or domain flagship (TMLR, EMBC)",
+  "B": "Solid specialty conference or archival student workshop (BioCAS, NAACL SRW)",
+  "C": "Non-archival workshop"
+ },
+ "private_repo": "https://github.com/SandeepVijayarao/research-pipeline",
+ "items": [
+  {
+   "id": "07",
+   "kind": "paper",
+   "title": "GUI grounding evaluation (layout-disjoint splits)",
+   "stage": "Upgrading for A++",
+   "progress": 0.1111,
+   "done": 1,
+   "total": 9,
+   "target": {
+    "venue": "ICML 2027",
+    "tier": "A++",
+    "deadline": "2027-01-22",
+    "estimated": false,
+    "days": 36
+   },
+   "fallback": {
+    "venue": "NeurIPS 2027 Evaluations & Datasets",
+    "tier": "A+",
+    "deadline": "2027-05-03",
+    "estimated": true,
+    "days": 137
+   },
+   "early": null,
+   "todo": [
+    [
+     "Inventory existing code",
+     "claude"
+    ],
+    [
+     "Add two more VLM families (different architecture and size)",
+     "claude"
+    ],
+    [
+     "Evaluate on a real-app grounding benchmark",
+     "claude"
+    ],
+    [
+     "More LoRA seeds and confidence intervals",
+     "claude"
+    ],
+    [
+     "Convert to ICML format and rewrite related work",
+     "claude"
+    ],
+    [
+     "Mock review and revision",
+     "claude"
+    ],
+    [
+     "Rewrite in your own words and complete the LLM-use statement",
+     "me"
+    ],
+    [
+     "Submit to ICML on OpenReview",
+     "me"
+    ]
+   ],
+   "completed": [
+    "First draft (ICLR workshop format)"
+   ],
+   "suggestions": [
+    "Strongest effect size in the portfolio; a second model family and a real-app benchmark are what move it from workshop to main track."
+   ],
+   "repo": "https://github.com/sandeepvijayarao09/screenshot-ui-grounding",
+   "private_links": [
+    {
+     "name": "notes",
+     "url": "https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/07-screenshot-ui-grounding/NOTES.md"
+    },
+    {
+     "name": "draft",
+     "url": "https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/07-screenshot-ui-grounding/main.pdf"
+    }
+   ],
+   "references": [
+    {
+     "name": "ICML 2027",
+     "url": "https://icml.cc"
+    }
+   ]
+  },
+  {
+   "id": "08",
+   "kind": "paper",
+   "title": "Protein LM benchmark audit (grouped test sets)",
+   "stage": "Upgrading for A++",
+   "progress": 0.125,
+   "done": 1,
+   "total": 8,
+   "target": {
+    "venue": "ICML 2027",
+    "tier": "A++",
+    "deadline": "2027-01-22",
+    "estimated": false,
+    "days": 36
+   },
+   "fallback": {
+    "venue": "NeurIPS 2027 Evaluations & Datasets",
+    "tier": "A+",
+    "deadline": "2027-05-03",
+    "estimated": true,
+    "days": 137
+   },
+   "early": null,
+   "todo": [
+    [
+     "Approve download of TAPE data (1.8 MB) and extra benchmark data",
+     "me"
+    ],
+    [
+     "Run the 12 missing seed runs",
+     "claude"
+    ],
+    [
+     "Extend the shortcut audit to 3-4 more grouped benchmarks",
+     "claude"
+    ],
+    [
+     "Convert to ICML format and rewrite related work",
+     "claude"
+    ],
+    [
+     "Mock review and revision",
+     "claude"
+    ],
+    [
+     "Rewrite in your own words and complete the LLM-use statement",
+     "me"
+    ],
+    [
+     "Submit to ICML on OpenReview",
+     "me"
+    ]
+   ],
+   "completed": [
+    "First draft (ICLR workshop format)"
+   ],
+   "suggestions": [
+    "The clean \"benchmark beaten by a predictor that ignores mutations\" finding generalises if other grouped benchmarks show the same flaw."
+   ],
+   "repo": "https://github.com/sandeepvijayarao09/protein-lm-distributed-finetune",
+   "private_links": [
+    {
+     "name": "notes",
+     "url": "https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/08-protein-lm-shortcuts/NOTES.md"
+    },
+    {
+     "name": "draft",
+     "url": "https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/08-protein-lm-shortcuts/main.pdf"
+    }
+   ],
+   "references": [
+    {
+     "name": "ICML 2027",
+     "url": "https://icml.cc"
+    }
+   ]
+  },
+  {
+   "id": "05",
+   "kind": "paper",
+   "title": "RAG reproducibility study",
+   "stage": "Experiments finishing",
+   "progress": 0.4,
+   "done": 4,
+   "total": 10,
+   "target": {
+    "venue": "SIGIR 2027 Reproducibility track",
+    "tier": "A+",
+    "deadline": "2027-02-04",
+    "estimated": false,
+    "days": 49
+   },
+   "fallback": {
+    "venue": "ECIR 2028 Reproducibility track",
+    "tier": "A",
+    "deadline": "2027-10-01",
+    "estimated": true,
+    "days": 288
+   },
+   "early": null,
+   "todo": [
+    [
+     "Restart remaining runs (exact HyDE on both datasets",
+     "claude"
+    ],
+    [
+     "Final tables with CIs and Holm correction",
+     "claude"
+    ],
+    [
+     "Write the NFCorpus and exact-HyDE sections into the paper",
+     "claude"
+    ],
+    [
+     "Merge exp/nfcorpus-hyde branch",
+     "claude"
+    ],
+    [
+     "Email track chairs about posting to arXiv",
+     "me"
+    ],
+    [
+     "Rewrite in your own words; submit abstract (4 Feb) and paper (11 Feb)",
+     "me"
+    ]
+   ],
+   "completed": [
+    "Draft",
+    "Mock review",
+    "Revision (replication table",
+    "NFCorpus replication - first-stage"
+   ],
+   "suggestions": [
+    "Already the best top-tier shot. Finish the runs first; nothing else blocks it."
+   ],
+   "repo": "https://github.com/sandeepvijayarao09/rag-from-scratch",
+   "private_links": [
+    {
+     "name": "notes",
+     "url": "https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/05-rag-from-scratch/NOTES.md"
+    },
+    {
+     "name": "review",
+     "url": "https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/05-rag-from-scratch/MOCK-REVIEW.md"
+    },
+    {
+     "name": "checklist",
+     "url": "https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/05-rag-from-scratch/SUBMISSION-CHECKLIST.md"
+    },
+    {
+     "name": "draft",
+     "url": "https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/05-rag-from-scratch/main.pdf"
+    }
+   ],
+   "references": [
+    {
+     "name": "SIGIR",
+     "url": "https://sigir.org"
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "kind": "paper",
+   "title": "LLM routing audit",
+   "stage": "Ready for arXiv + SRW; upgrade planned",
+   "progress": 0.4545,
+   "done": 5,
+   "total": 11,
+   "target": {
+    "venue": "EMNLP 2027 (via ARR)",
+    "tier": "A++",
+    "deadline": "2027-05-25",
+    "estimated": true,
+    "days": 159
+   },
+   "fallback": {
+    "venue": "EMNLP 2027 Findings (same submission) or COLM",
+    "tier": "A+",
+    "deadline": "2027-05-25",
+    "estimated": true,
+    "days": 159
+   },
+   "early": {
+    "venue": "NAACL 2027 SRW (non-archival)",
+    "tier": "B",
+    "deadline": "2027-01-11",
+    "estimated": false,
+    "days": 25
+   },
+   "todo": [
+    [
+     "Get arXiv endorsement and upload",
+     "me"
+    ],
+    [
+     "Submit to NAACL SRW as non-archival (11 Jan) with student-status proof",
+     "me"
+    ],
+    [
+     "Approve API budget for the upgrade (~$50-150)",
+     "me"
+    ],
+    [
+     "Measure real answer quality instead of routing labels",
+     "claude"
+    ],
+    [
+     "Compare 3-4 routers on a public routing benchmark",
+     "claude"
+    ],
+    [
+     "Find an ARR service contributor (needed for EMNLP)",
+     "me"
+    ]
+   ],
+   "completed": [
+    "Draft (ACL and arXiv versions)",
+    "Mock review and revision",
+    "Sole-author decision recorded",
+    "arXiv package built and tested",
+    "Anonymous SRW short version"
+   ],
+   "suggestions": [
+    "The upgrade turns a single-system audit into a general finding about learned routers."
+   ],
+   "repo": "https://github.com/sandeepvijayarao09/dual-llm-system",
+   "private_links": [
+    {
+     "name": "notes",
+     "url": "https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/03-dual-llm-router/NOTES.md"
+    },
+    {
+     "name": "review",
+     "url": "https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/03-dual-llm-router/MOCK-REVIEW.md"
+    },
+    {
+     "name": "checklist",
+     "url": "https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/03-dual-llm-router/SUBMISSION-CHECKLIST.md"
+    },
+    {
+     "name": "arxiv",
+     "url": "https://github.com/SandeepVijayarao/research-pipeline/blob/main/arxiv-packages/SUBMIT-ARXIV.md"
+    },
+    {
+     "name": "srw",
+     "url": "https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/SRW-NAACL2027.md"
+    }
+   ],
+   "references": [
+    {
+     "name": "NAACL 2027 SRW",
+     "url": "https://naacl27-srw.github.io/"
+    },
+    {
+     "name": "ARR qualifications",
+     "url": "https://aclrollingreview.org/qualifications"
+    },
+    {
+     "name": "arXiv endorsement",
+     "url": "https://info.arxiv.org/help/endorsement.html"
+    }
+   ]
+  },
+  {
+   "id": "01",
+   "kind": "paper",
+   "title": "BCI decoder evaluation (offline vs closed loop)",
+   "stage": "Revised; deciding EMBC vs NeurIPS",
+   "progress": 0.375,
+   "done": 3,
+   "total": 8,
+   "target": {
+    "venue": "NeurIPS 2027 (main)",
+    "tier": "A++",
+    "deadline": "2027-05-15",
+    "estimated": true,
+    "days": 149
+   },
+   "fallback": {
+    "venue": "TMLR",
+    "tier": "A",
+    "deadline": "rolling",
+    "estimated": false,
+    "days": null
+   },
+   "early": {
+    "venue": "IEEE EMBC 2027",
+    "tier": "A",
+    "deadline": "2027-01-24",
+    "estimated": false,
+    "days": 38
+   },
+   "todo": [
+    [
+     "Decide: EMBC now (24 Jan) or hold the work for NeurIPS",
+     "me"
+    ],
+    [
+     "Private task",
+     "me"
+    ],
+    [
+     "Show the result on more datasets and user models",
+     "claude"
+    ],
+    [
+     "Merge in the falcon-stability and neurorecursion results",
+     "claude"
+    ],
+    [
+     "Research HPC allocation (not course accounts)",
+     "me"
+    ]
+   ],
+   "completed": [
+    "Draft",
+    "Mock review and revision",
+    "Training-seed robustness (5 seeds)"
+   ],
+   "suggestions": [
+    "Distinctive result; generality across datasets and simulators is what NeurIPS reviewers will ask for."
+   ],
+   "repo": "https://github.com/sandeepvijayarao09/closed-loop-bps",
+   "private_links": [
+    {
+     "name": "notes",
+     "url": "https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/01-closed-loop-bps/NOTES.md"
+    },
+    {
+     "name": "review",
+     "url": "https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/01-closed-loop-bps/MOCK-REVIEW.md"
+    },
+    {
+     "name": "checklist",
+     "url": "https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/01-closed-loop-bps/SUBMISSION-CHECKLIST.md"
+    },
+    {
+     "name": "draft",
+     "url": "https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/01-closed-loop-bps/main.pdf"
+    }
+   ],
+   "references": [
+    {
+     "name": "NeurIPS",
+     "url": "https://neurips.cc"
+    },
+    {
+     "name": "EMBC 2027",
+     "url": "https://embc.embs.org/2027/"
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "kind": "paper",
+   "title": "Small on-device language model for device control",
+   "stage": "Ready for arXiv + SRW",
+   "progress": 0.5,
+   "done": 4,
+   "total": 8,
+   "target": {
+    "venue": "EMNLP 2027 (via ARR)",
+    "tier": "A++",
+    "deadline": "2027-05-25",
+    "estimated": true,
+    "days": 159
+   },
+   "fallback": {
+    "venue": "COLM 2027",
+    "tier": "A+",
+    "deadline": "2027-03-31",
+    "estimated": true,
+    "days": 104
+   },
+   "early": {
+    "venue": "NAACL 2027 SRW (non-archival)",
+    "tier": "B",
+    "deadline": "2027-01-11",
+    "estimated": false,
+    "days": 25
+   },
+   "todo": [
+    [
+     "Get arXiv endorsement and upload",
+     "me"
+    ],
+    [
+     "Submit to NAACL SRW as non-archival (11 Jan)",
+     "me"
+    ],
+    [
+     "Larger held-out test set (300+ tasks)",
+     "claude"
+    ],
+    [
+     "Add 2-3 more small baselines and an on-device run",
+     "claude"
+    ]
+   ],
+   "completed": [
+    "Draft (ACL and arXiv versions)",
+    "Mock review and revision",
+    "arXiv package built and tested",
+    "Anonymous SRW short version"
+   ],
+   "suggestions": [
+    "Small test set is the main reviewer risk; fix that before any A++ attempt."
+   ],
+   "repo": "https://github.com/sandeepvijayarao09/DeviceControlSlm",
+   "private_links": [
+    {
+     "name": "notes",
+     "url": "https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/04-device-control-slm/NOTES.md"
+    },
+    {
+     "name": "review",
+     "url": "https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/04-device-control-slm/MOCK-REVIEW.md"
+    },
+    {
+     "name": "checklist",
+     "url": "https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/04-device-control-slm/SUBMISSION-CHECKLIST.md"
+    },
+    {
+     "name": "arxiv",
+     "url": "https://github.com/SandeepVijayarao/research-pipeline/blob/main/arxiv-packages/SUBMIT-ARXIV.md"
+    }
+   ],
+   "references": [
+    {
+     "name": "NAACL 2027 SRW",
+     "url": "https://naacl27-srw.github.io/"
+    }
+   ]
+  },
+  {
+   "id": "06",
+   "kind": "paper",
+   "title": "LLM quantization benchmark",
+   "stage": "Drafted",
+   "progress": 0.25,
+   "done": 1,
+   "total": 4,
+   "target": {
+    "venue": "NeurIPS 2027 Evaluations & Datasets",
+    "tier": "A+",
+    "deadline": "2027-05-03",
+    "estimated": true,
+    "days": 137
+   },
+   "fallback": {
+    "venue": "TMLR",
+    "tier": "A",
+    "deadline": "rolling",
+    "estimated": false,
+    "days": null
+   },
+   "early": {
+    "venue": "ICLR 2027 workshop (non-archival)",
+    "tier": "C",
+    "deadline": "2027-02-01",
+    "estimated": false,
+    "days": 46
+   },
+   "todo": [
+    [
+     "Submit to an ICLR 2027 workshop",
+     "me"
+    ],
+    [
+     "Add 3-4 models and a datacenter GPU",
+     "claude"
+    ],
+    [
+     "More throughput repeats and batch sizes",
+     "claude"
+    ]
+   ],
+   "completed": [
+    "Draft"
+   ],
+   "suggestions": [
+    "No realistic A++ route; aim for E&D with broader hardware coverage."
+   ],
+   "repo": "https://github.com/sandeepvijayarao09/vllm-quant-bench",
+   "private_links": [
+    {
+     "name": "notes",
+     "url": "https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/06-vllm-quant-bench/NOTES.md"
+    },
+    {
+     "name": "draft",
+     "url": "https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/06-vllm-quant-bench/main.pdf"
+    }
+   ],
+   "references": [
+    {
+     "name": "ICLR 2027",
+     "url": "https://iclr.cc"
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "kind": "paper",
+   "title": "Spike detection on implant-class hardware",
+   "stage": "Drafted",
+   "progress": 0.25,
+   "done": 1,
+   "total": 4,
+   "target": {
+    "venue": "NeurIPS 2027 (inside the BCI paper)",
+    "tier": "A++",
+    "deadline": "2027-05-15",
+    "estimated": true,
+    "days": 149
+   },
+   "fallback": {
+    "venue": "IEEE BioCAS 2027",
+    "tier": "B",
+    "deadline": "2027-06-11",
+    "estimated": false,
+    "days": 176
+   },
+   "early": null,
+   "todo": [
+    [
+     "Fill the one missing citation",
+     "claude"
+    ],
+    [
+     "Private task",
+     "me"
+    ],
+    [
+     "Fold into the BCI cluster paper as the hardware section",
+     "claude"
+    ]
+   ],
+   "completed": [
+    "Draft"
+   ],
+   "suggestions": [
+    "Best kept as part of the BCI paper; BioCAS is the standalone fallback."
+   ],
+   "repo": "https://github.com/sandeepvijayarao09/spike-edge",
+   "private_links": [
+    {
+     "name": "notes",
+     "url": "https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/02-spike-edge/NOTES.md"
+    },
+    {
+     "name": "draft",
+     "url": "https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/02-spike-edge/main.pdf"
+    }
+   ],
+   "references": [
+    {
+     "name": "BioCAS 2027",
+     "url": "https://ieee-biocas.org"
+    }
+   ]
+  },
+  {
+   "id": "P2",
+   "kind": "patent",
+   "title": "Patent filing 2",
+   "stage": "Draft ready",
+   "progress": 0.5,
+   "done": 2,
+   "total": 4,
+   "target": null,
+   "fallback": null,
+   "early": null,
+   "todo": [],
+   "completed": [],
+   "suggestions": [],
+   "repo": null,
+   "private_links": [],
+   "references": []
+  },
+  {
+   "id": "P1",
+   "kind": "patent",
+   "title": "Patent filing 1",
+   "stage": "On hold",
+   "progress": 0.5,
+   "done": 2,
+   "total": 4,
+   "target": null,
+   "fallback": null,
+   "early": null,
+   "todo": [],
+   "completed": [],
+   "suggestions": [],
+   "repo": null,
+   "private_links": [],
+   "references": []
+  },
+  {
+   "id": "P3",
+   "kind": "patent",
+   "title": "Patent filing 3",
+   "stage": "Not filing",
+   "progress": 1.0,
+   "done": 1,
+   "total": 1,
+   "target": null,
+   "fallback": null,
+   "early": null,
+   "todo": [],
+   "completed": [],
+   "suggestions": [],
+   "repo": null,
+   "private_links": [],
+   "references": []
+  },
+  {
+   "id": "ADMIN",
+   "kind": "admin",
+   "title": "Author tasks",
+   "stage": "Open",
+   "progress": 0.0,
+   "done": 0,
+   "total": 5,
+   "target": null,
+   "fallback": null,
+   "early": null,
+   "todo": [
+    [
+     "One professor email - arXiv endorsement + research HPC allocation + ARR contributor",
+     "me"
+    ],
+    [
+     "Student-status proof for SRW",
+     "me"
+    ],
+    [
+     "Private task",
+     "me"
+    ],
+    [
+     "Private task",
+     "me"
+    ],
+    [
+     "Byline: Sandeep Vijayarao or full name",
+     "me"
+    ]
+   ],
+   "completed": [],
+   "suggestions": [],
+   "repo": null,
+   "private_links": [],
+   "references": []
+  }
+ ]
+}

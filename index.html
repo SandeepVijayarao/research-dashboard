@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Research pipeline · Sandeep Vijayarao</title>
+<style>
+:root{--bg:#f7f7f5;--fg:#1d1d1b;--mut:#6b6b66;--card:#fff;--line:#e6e5e0;--acc:#2f5bd3;--ok:#2e8b57;--warn:#c77700;--bad:#c0392b;--track:#ecebe6}
+@media (prefers-color-scheme:dark){:root{--bg:#151514;--fg:#ecebe6;--mut:#9a9a94;--card:#1f1f1d;--line:#2e2e2b;--acc:#7c9cf0;--track:#2c2c29}}
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;background:var(--bg);color:var(--fg)}
+main{max-width:1180px;margin:0 auto;padding:40px 24px 64px}h1{font-size:28px;margin:0 0 4px;letter-spacing:-.01em}
+.sub{color:var(--mut);margin:0 0 28px}.hero{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;margin-bottom:28px}
+.hero .big{display:flex;align-items:baseline;gap:12px;margin-bottom:10px}.hero .big b{font-size:44px;line-height:1;letter-spacing:-.02em}
+.bar{flex:1;height:10px;background:var(--track);border-radius:99px;overflow:hidden}.bar span{display:block;height:100%;background:var(--acc);border-radius:99px}
+.hero .bar{height:14px}.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px;margin-top:18px}
+.stat small{display:block;color:var(--mut);font-size:12px;text-transform:uppercase;letter-spacing:.06em}.stat span{font-size:18px;font-weight:600}
+h2{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--mut);margin:36px 0 12px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+td,th{padding:10px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}tr:last-child td{border-bottom:0}
+td.num{font-variant-numeric:tabular-nums;font-weight:600;width:56px}.muted{color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 18px 14px;display:flex;flex-direction:column;gap:8px}
+.card header{display:flex;gap:8px;align-items:center;font-size:12px;color:var(--mut)}.id{font-weight:700;color:var(--fg)}
+.kind{border:1px solid var(--line);border-radius:6px;padding:1px 6px}.stage{margin-left:auto}
+.card h3{margin:0;font-size:16px;line-height:1.35}.prow{display:flex;align-items:center;gap:10px}.pnum{font-weight:600;font-variant-numeric:tabular-nums}.pcount{color:var(--mut);font-size:12px}
+.venue{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:13px}.vlabel{color:var(--mut);width:58px}.vdate{color:var(--mut);font-variant-numeric:tabular-nums}
+.tier{display:inline-block;min-width:30px;text-align:center;font-size:11px;font-weight:700;border-radius:6px;padding:1px 6px;background:var(--track)}
+.tApp{background:#2f5bd3;color:#fff}.tAp{background:#5b7fe0;color:#fff}.tA{background:#8aa3e8;color:#10204d}.tB{background:#d7dcea;color:#1d2a4d}.tC{background:var(--track);color:var(--mut)}
+.chip{font-size:11px;border-radius:99px;padding:1px 8px;background:var(--track)}.chip.urgent{background:var(--bad);color:#fff}.chip.soon{background:var(--warn);color:#fff}.chip.muted{color:var(--mut)}
+details{font-size:13px}summary{cursor:pointer;color:var(--mut);padding:2px 0}ul{margin:6px 0 2px;padding-left:0;list-style:none}li{padding:3px 0;display:flex;gap:8px}
+ul.done li{color:var(--mut);text-decoration:line-through;text-decoration-color:var(--line)}ul.done li::before{content:"✓";color:var(--ok);text-decoration:none}
+.who{flex:none;font-size:10px;font-weight:700;border-radius:4px;padding:1px 5px;height:fit-content;margin-top:2px}.who.me{background:#fde7c8;color:#7a4a00}.who.cl{background:#dfe7fb;color:#22408f}
+.sugg{margin:2px 0;font-size:13px;color:var(--mut);border-left:3px solid var(--acc);padding-left:10px}.note{margin:0;font-size:13px;color:var(--mut)}
+.links{display:flex;flex-wrap:wrap;gap:12px;font-size:13px;border-top:1px solid var(--line);padding-top:10px;margin-top:auto}a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+.legend{list-style:none;padding:0;display:grid;gap:6px;font-size:13px;color:var(--mut)}.legend li{display:flex;gap:10px;align-items:center}
+footer{margin-top:40px;color:var(--mut);font-size:12px}
+</style></head><body><main>
+<h1>Research pipeline</h1>
+<p class="sub">Sandeep Vijayarao · Research Scientist / Engineer roles at frontier labs; graduating May 2027</p>
+<section class="hero">
+  <div class="big"><b>37%</b><span class="muted">overall progress</span></div>
+  <div class="bar" role="progressbar" aria-label="Overall progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="37"><span style="width:37.2%"></span></div>
+  <div class="stats">
+    <div class="stat"><small>Tasks done</small><span>25 / 76</span></div>
+    <div class="stat"><small>Open for you</small><span>27</span></div>
+    <div class="stat"><small>Open for Claude</small><span>24</span></div>
+    <div class="stat"><small>Next deadline</small><span>25 days · 03 → NAACL 2027 SRW (non-archival)</span></div>
+  </div>
+  <p class="sugg" style="margin-top:16px">Submit each paper to an A++ venue first; if rejected, cascade to the A+ fallback (one venue at a time).</p>
+</section>
+<h2>Upcoming deadlines</h2>
+<table><tbody><tr><td class="num">25</td><td>2027-01-11</td><td>03 · LLM routing audit</td><td>NAACL 2027 SRW (non-archival)</td><td><span class="tier tB">B</span></td><td class="muted">early</td></tr><tr><td class="num">25</td><td>2027-01-11</td><td>04 · Small on-device language model for device control</td><td>NAACL 2027 SRW (non-archival)</td><td><span class="tier tB">B</span></td><td class="muted">early</td></tr><tr><td class="num">36</td><td>2027-01-22</td><td>07 · GUI grounding evaluation (layout-disjoint splits)</td><td>ICML 2027</td><td><span class="tier tApp">A++</span></td><td class="muted">target</td></tr><tr><td class="num">36</td><td>2027-01-22</td><td>08 · Protein LM benchmark audit (grouped test sets)</td><td>ICML 2027</td><td><span class="tier tApp">A++</span></td><td class="muted">target</td></tr><tr><td class="num">38</td><td>2027-01-24</td><td>01 · BCI decoder evaluation (offline vs closed loop)</td><td>IEEE EMBC 2027</td><td><span class="tier tA">A</span></td><td class="muted">early</td></tr><tr><td class="num">46</td><td>2027-02-01</td><td>06 · LLM quantization benchmark</td><td>ICLR 2027 workshop (non-archival)</td><td><span class="tier tC">C</span></td><td class="muted">early</td></tr><tr><td class="num">49</td><td>2027-02-04</td><td>05 · RAG reproducibility study</td><td>SIGIR 2027 Reproducibility track</td><td><span class="tier tAp">A+</span></td><td class="muted">target</td></tr><tr><td class="num">104</td><td>2027-03-31 (est.)</td><td>04 · Small on-device language model for device control</td><td>COLM 2027</td><td><span class="tier tAp">A+</span></td><td class="muted">fallback</td></tr><tr><td class="num">137</td><td>2027-05-03 (est.)</td><td>07 · GUI grounding evaluation (layout-disjoint splits)</td><td>NeurIPS 2027 Evaluations &amp; Datasets</td><td><span class="tier tAp">A+</span></td><td class="muted">fallback</td></tr><tr><td class="num">137</td><td>2027-05-03 (est.)</td><td>08 · Protein LM benchmark audit (grouped test sets)</td><td>NeurIPS 2027 Evaluations &amp; Datasets</td><td><span class="tier tAp">A+</span></td><td class="muted">fallback</td></tr><tr><td class="num">137</td><td>2027-05-03 (est.)</td><td>06 · LLM quantization benchmark</td><td>NeurIPS 2027 Evaluations &amp; Datasets</td><td><span class="tier tAp">A+</span></td><td class="muted">target</td></tr><tr><td class="num">149</td><td>2027-05-15 (est.)</td><td>01 · BCI decoder evaluation (offline vs closed loop)</td><td>NeurIPS 2027 (main)</td><td><span class="tier tApp">A++</span></td><td class="muted">target</td></tr></tbody></table>
+<h2>Work items</h2>
+<div class="grid">
+<article class="card">
+  <header><span class="id">07</span><span class="kind">Paper</span><span class="stage">Upgrading for A++</span></header>
+  <h3>GUI grounding evaluation (layout-disjoint splits)</h3>
+  <div class="prow"><div class="bar" role="progressbar" aria-label="GUI grounding evaluation (layout-disjoint splits)" aria-valuemin="0" aria-valuemax="100" aria-valuenow="11"><span style="width:11.1%"></span></div><span class="pnum">11%</span><span class="pcount">1/9</span></div>
+  <div class="venue"><span class="vlabel">Target</span><span class="tier tApp">A++</span><span class="vname">ICML 2027</span><span class="vdate">2027-01-22</span><span class="chip soon">36 d left</span></div><div class="venue"><span class="vlabel">Fallback</span><span class="tier tAp">A+</span><span class="vname">NeurIPS 2027 Evaluations &amp; Datasets</span><span class="vdate">2027-05-03</span><span class="chip">137 d left · est.</span></div>
+  <p class="sugg">Strongest effect size in the portfolio; a second model family and a real-app benchmark are what move it from workshop to main track.</p>
+  <details open><summary>To do · 8</summary><ul class="todo"><li><span class="who cl">Claude</span>Inventory existing code</li><li><span class="who cl">Claude</span>Add two more VLM families (different architecture and size)</li><li><span class="who cl">Claude</span>Evaluate on a real-app grounding benchmark</li><li><span class="who cl">Claude</span>More LoRA seeds and confidence intervals</li><li><span class="who cl">Claude</span>Convert to ICML format and rewrite related work</li><li><span class="who cl">Claude</span>Mock review and revision</li><li><span class="who me">You</span>Rewrite in your own words and complete the LLM-use statement</li><li><span class="who me">You</span>Submit to ICML on OpenReview</li></ul></details>
+  <details><summary>Done · 1</summary><ul class="done"><li>First draft (ICLR workshop format)</li></ul></details>
+  <nav class="links"><a href="https://github.com/sandeepvijayarao09/screenshot-ui-grounding">Code</a> <a href="https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/07-screenshot-ui-grounding/NOTES.md" title="Private: visible when signed in">Notes 🔒</a> <a href="https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/07-screenshot-ui-grounding/main.pdf" title="Private: visible when signed in">Draft 🔒</a> <a href="https://icml.cc">ICML 2027</a></nav>
+</article>
+<article class="card">
+  <header><span class="id">08</span><span class="kind">Paper</span><span class="stage">Upgrading for A++</span></header>
+  <h3>Protein LM benchmark audit (grouped test sets)</h3>
+  <div class="prow"><div class="bar" role="progressbar" aria-label="Protein LM benchmark audit (grouped test sets)" aria-valuemin="0" aria-valuemax="100" aria-valuenow="12"><span style="width:12.5%"></span></div><span class="pnum">12%</span><span class="pcount">1/8</span></div>
+  <div class="venue"><span class="vlabel">Target</span><span class="tier tApp">A++</span><span class="vname">ICML 2027</span><span class="vdate">2027-01-22</span><span class="chip soon">36 d left</span></div><div class="venue"><span class="vlabel">Fallback</span><span class="tier tAp">A+</span><span class="vname">NeurIPS 2027 Evaluations &amp; Datasets</span><span class="vdate">2027-05-03</span><span class="chip">137 d left · est.</span></div>
+  <p class="sugg">The clean &quot;benchmark beaten by a predictor that ignores mutations&quot; finding generalises if other grouped benchmarks show the same flaw.</p>
+  <details open><summary>To do · 7</summary><ul class="todo"><li><span class="who me">You</span>Approve download of TAPE data (1.8 MB) and extra benchmark data</li><li><span class="who cl">Claude</span>Run the 12 missing seed runs</li><li><span class="who cl">Claude</span>Extend the shortcut audit to 3-4 more grouped benchmarks</li><li><span class="who cl">Claude</span>Convert to ICML format and rewrite related work</li><li><span class="who cl">Claude</span>Mock review and revision</li><li><span class="who me">You</span>Rewrite in your own words and complete the LLM-use statement</li><li><span class="who me">You</span>Submit to ICML on OpenReview</li></ul></details>
+  <details><summary>Done · 1</summary><ul class="done"><li>First draft (ICLR workshop format)</li></ul></details>
+  <nav class="links"><a href="https://github.com/sandeepvijayarao09/protein-lm-distributed-finetune">Code</a> <a href="https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/08-protein-lm-shortcuts/NOTES.md" title="Private: visible when signed in">Notes 🔒</a> <a href="https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/08-protein-lm-shortcuts/main.pdf" title="Private: visible when signed in">Draft 🔒</a> <a href="https://icml.cc">ICML 2027</a></nav>
+</article>
+<article class="card">
+  <header><span class="id">05</span><span class="kind">Paper</span><span class="stage">Experiments finishing</span></header>
+  <h3>RAG reproducibility study</h3>
+  <div class="prow"><div class="bar" role="progressbar" aria-label="RAG reproducibility study" aria-valuemin="0" aria-valuemax="100" aria-valuenow="40"><span style="width:40.0%"></span></div><span class="pnum">40%</span><span class="pcount">4/10</span></div>
+  <div class="venue"><span class="vlabel">Target</span><span class="tier tAp">A+</span><span class="vname">SIGIR 2027 Reproducibility track</span><span class="vdate">2027-02-04</span><span class="chip">49 d left</span></div><div class="venue"><span class="vlabel">Fallback</span><span class="tier tA">A</span><span class="vname">ECIR 2028 Reproducibility track</span><span class="vdate">2027-10-01</span><span class="chip">288 d left · est.</span></div>
+  <p class="sugg">Already the best top-tier shot. Finish the runs first; nothing else blocks it.</p>
+  <details open><summary>To do · 6</summary><ul class="todo"><li><span class="who cl">Claude</span>Restart remaining runs (exact HyDE on both datasets</li><li><span class="who cl">Claude</span>Final tables with CIs and Holm correction</li><li><span class="who cl">Claude</span>Write the NFCorpus and exact-HyDE sections into the paper</li><li><span class="who cl">Claude</span>Merge exp/nfcorpus-hyde branch</li><li><span class="who me">You</span>Email track chairs about posting to arXiv</li><li><span class="who me">You</span>Rewrite in your own words; submit abstract (4 Feb) and paper (11 Feb)</li></ul></details>
+  <details><summary>Done · 4</summary><ul class="done"><li>Draft</li><li>Mock review</li><li>Revision (replication table</li><li>NFCorpus replication - first-stage</li></ul></details>
+  <nav class="links"><a href="https://github.com/sandeepvijayarao09/rag-from-scratch">Code</a> <a href="https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/05-rag-from-scratch/NOTES.md" title="Private: visible when signed in">Notes 🔒</a> <a href="https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/05-rag-from-scratch/MOCK-REVIEW.md" title="Private: visible when signed in">Review 🔒</a> <a href="https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/05-rag-from-scratch/SUBMISSION-CHECKLIST.md" title="Private: visible when signed in">Checklist 🔒</a> <a href="https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/05-rag-from-scratch/main.pdf" title="Private: visible when signed in">Draft 🔒</a> <a href="https://sigir.org">SIGIR</a></nav>
+</article>
+<article class="card">
+  <header><span class="id">03</span><span class="kind">Paper</span><span class="stage">Ready for arXiv + SRW; upgrade planned</span></header>
+  <h3>LLM routing audit</h3>
+  <div class="prow"><div class="bar" role="progressbar" aria-label="LLM routing audit" aria-valuemin="0" aria-valuemax="100" aria-valuenow="45"><span style="width:45.5%"></span></div><span class="pnum">45%</span><span class="pcount">5/11</span></div>
+  <div class="venue"><span class="vlabel">Target</span><span class="tier tApp">A++</span><span class="vname">EMNLP 2027 (via ARR)</span><span class="vdate">2027-05-25</span><span class="chip">159 d left · est.</span></div><div class="venue"><span class="vlabel">Fallback</span><span class="tier tAp">A+</span><span class="vname">EMNLP 2027 Findings (same submission) or COLM</span><span class="vdate">2027-05-25</span><span class="chip">159 d left · est.</span></div><div class="venue"><span class="vlabel">Early</span><span class="tier tB">B</span><span class="vname">NAACL 2027 SRW (non-archival)</span><span class="vdate">2027-01-11</span><span class="chip soon">25 d left</span></div>
+  <p class="sugg">The upgrade turns a single-system audit into a general finding about learned routers.</p>
+  <details open><summary>To do · 6</summary><ul class="todo"><li><span class="who me">You</span>Get arXiv endorsement and upload</li><li><span class="who me">You</span>Submit to NAACL SRW as non-archival (11 Jan) with student-status proof</li><li><span class="who me">You</span>Approve API budget for the upgrade (~$50-150)</li><li><span class="who cl">Claude</span>Measure real answer quality instead of routing labels</li><li><span class="who cl">Claude</span>Compare 3-4 routers on a public routing benchmark</li><li><span class="who me">You</span>Find an ARR service contributor (needed for EMNLP)</li></ul></details>
+  <details><summary>Done · 5</summary><ul class="done"><li>Draft (ACL and arXiv versions)</li><li>Mock review and revision</li><li>Sole-author decision recorded</li><li>arXiv package built and tested</li><li>Anonymous SRW short version</li></ul></details>
+  <nav class="links"><a href="https://github.com/sandeepvijayarao09/dual-llm-system">Code</a> <a href="https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/03-dual-llm-router/NOTES.md" title="Private: visible when signed in">Notes 🔒</a> <a href="https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/03-dual-llm-router/MOCK-REVIEW.md" title="Private: visible when signed in">Review 🔒</a> <a href="https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/03-dual-llm-router/SUBMISSION-CHECKLIST.md" title="Private: visible when signed in">Checklist 🔒</a> <a href="https://github.com/SandeepVijayarao/research-pipeline/blob/main/arxiv-packages/SUBMIT-ARXIV.md" title="Private: visible when signed in">Arxiv 🔒</a> <a href="https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/SRW-NAACL2027.md" title="Private: visible when signed in">Srw 🔒</a> <a href="https://naacl27-srw.github.io/">NAACL 2027 SRW</a> <a href="https://aclrollingreview.org/qualifications">ARR qualifications</a> <a href="https://info.arxiv.org/help/endorsement.html">arXiv endorsement</a></nav>
+</article>
+<article class="card">
+  <header><span class="id">01</span><span class="kind">Paper</span><span class="stage">Revised; deciding EMBC vs NeurIPS</span></header>
+  <h3>BCI decoder evaluation (offline vs closed loop)</h3>
+  <div class="prow"><div class="bar" role="progressbar" aria-label="BCI decoder evaluation (offline vs closed loop)" aria-valuemin="0" aria-valuemax="100" aria-valuenow="38"><span style="width:37.5%"></span></div><span class="pnum">38%</span><span class="pcount">3/8</span></div>
+  <div class="venue"><span class="vlabel">Target</span><span class="tier tApp">A++</span><span class="vname">NeurIPS 2027 (main)</span><span class="vdate">2027-05-15</span><span class="chip">149 d left · est.</span></div><div class="venue"><span class="vlabel">Fallback</span><span class="tier tA">A</span><span class="vname">TMLR</span><span class="vdate">rolling</span></div><div class="venue"><span class="vlabel">Early</span><span class="tier tA">A</span><span class="vname">IEEE EMBC 2027</span><span class="vdate">2027-01-24</span><span class="chip soon">38 d left</span></div>
+  <p class="sugg">Distinctive result; generality across datasets and simulators is what NeurIPS reviewers will ask for.</p>
+  <details open><summary>To do · 5</summary><ul class="todo"><li><span class="who me">You</span>Decide: EMBC now (24 Jan) or hold the work for NeurIPS</li><li><span class="who me">You</span>Private task</li><li><span class="who cl">Claude</span>Show the result on more datasets and user models</li><li><span class="who cl">Claude</span>Merge in the falcon-stability and neurorecursion results</li><li><span class="who me">You</span>Research HPC allocation (not course accounts)</li></ul></details>
+  <details><summary>Done · 3</summary><ul class="done"><li>Draft</li><li>Mock review and revision</li><li>Training-seed robustness (5 seeds)</li></ul></details>
+  <nav class="links"><a href="https://github.com/sandeepvijayarao09/closed-loop-bps">Code</a> <a href="https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/01-closed-loop-bps/NOTES.md" title="Private: visible when signed in">Notes 🔒</a> <a href="https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/01-closed-loop-bps/MOCK-REVIEW.md" title="Private: visible when signed in">Review 🔒</a> <a href="https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/01-closed-loop-bps/SUBMISSION-CHECKLIST.md" title="Private: visible when signed in">Checklist 🔒</a> <a href="https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/01-closed-loop-bps/main.pdf" title="Private: visible when signed in">Draft 🔒</a> <a href="https://neurips.cc">NeurIPS</a> <a href="https://embc.embs.org/2027/">EMBC 2027</a></nav>
+</article>
+<article class="card">
+  <header><span class="id">04</span><span class="kind">Paper</span><span class="stage">Ready for arXiv + SRW</span></header>
+  <h3>Small on-device language model for device control</h3>
+  <div class="prow"><div class="bar" role="progressbar" aria-label="Small on-device language model for device control" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><span style="width:50.0%"></span></div><span class="pnum">50%</span><span class="pcount">4/8</span></div>
+  <div class="venue"><span class="vlabel">Target</span><span class="tier tApp">A++</span><span class="vname">EMNLP 2027 (via ARR)</span><span class="vdate">2027-05-25</span><span class="chip">159 d left · est.</span></div><div class="venue"><span class="vlabel">Fallback</span><span class="tier tAp">A+</span><span class="vname">COLM 2027</span><span class="vdate">2027-03-31</span><span class="chip">104 d left · est.</span></div><div class="venue"><span class="vlabel">Early</span><span class="tier tB">B</span><span class="vname">NAACL 2027 SRW (non-archival)</span><span class="vdate">2027-01-11</span><span class="chip soon">25 d left</span></div>
+  <p class="sugg">Small test set is the main reviewer risk; fix that before any A++ attempt.</p>
+  <details open><summary>To do · 4</summary><ul class="todo"><li><span class="who me">You</span>Get arXiv endorsement and upload</li><li><span class="who me">You</span>Submit to NAACL SRW as non-archival (11 Jan)</li><li><span class="who cl">Claude</span>Larger held-out test set (300+ tasks)</li><li><span class="who cl">Claude</span>Add 2-3 more small baselines and an on-device run</li></ul></details>
+  <details><summary>Done · 4</summary><ul class="done"><li>Draft (ACL and arXiv versions)</li><li>Mock review and revision</li><li>arXiv package built and tested</li><li>Anonymous SRW short version</li></ul></details>
+  <nav class="links"><a href="https://github.com/sandeepvijayarao09/DeviceControlSlm">Code</a> <a href="https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/04-device-control-slm/NOTES.md" title="Private: visible when signed in">Notes 🔒</a> <a href="https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/04-device-control-slm/MOCK-REVIEW.md" title="Private: visible when signed in">Review 🔒</a> <a href="https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/04-device-control-slm/SUBMISSION-CHECKLIST.md" title="Private: visible when signed in">Checklist 🔒</a> <a href="https://github.com/SandeepVijayarao/research-pipeline/blob/main/arxiv-packages/SUBMIT-ARXIV.md" title="Private: visible when signed in">Arxiv 🔒</a> <a href="https://naacl27-srw.github.io/">NAACL 2027 SRW</a></nav>
+</article>
+<article class="card">
+  <header><span class="id">06</span><span class="kind">Paper</span><span class="stage">Drafted</span></header>
+  <h3>LLM quantization benchmark</h3>
+  <div class="prow"><div class="bar" role="progressbar" aria-label="LLM quantization benchmark" aria-valuemin="0" aria-valuemax="100" aria-valuenow="25"><span style="width:25.0%"></span></div><span class="pnum">25%</span><span class="pcount">1/4</span></div>
+  <div class="venue"><span class="vlabel">Target</span><span class="tier tAp">A+</span><span class="vname">NeurIPS 2027 Evaluations &amp; Datasets</span><span class="vdate">2027-05-03</span><span class="chip">137 d left · est.</span></div><div class="venue"><span class="vlabel">Fallback</span><span class="tier tA">A</span><span class="vname">TMLR</span><span class="vdate">rolling</span></div><div class="venue"><span class="vlabel">Early</span><span class="tier tC">C</span><span class="vname">ICLR 2027 workshop (non-archival)</span><span class="vdate">2027-02-01</span><span class="chip">46 d left</span></div>
+  <p class="sugg">No realistic A++ route; aim for E&amp;D with broader hardware coverage.</p>
+  <details open><summary>To do · 3</summary><ul class="todo"><li><span class="who me">You</span>Submit to an ICLR 2027 workshop</li><li><span class="who cl">Claude</span>Add 3-4 models and a datacenter GPU</li><li><span class="who cl">Claude</span>More throughput repeats and batch sizes</li></ul></details>
+  <details><summary>Done · 1</summary><ul class="done"><li>Draft</li></ul></details>
+  <nav class="links"><a href="https://github.com/sandeepvijayarao09/vllm-quant-bench">Code</a> <a href="https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/06-vllm-quant-bench/NOTES.md" title="Private: visible when signed in">Notes 🔒</a> <a href="https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/06-vllm-quant-bench/main.pdf" title="Private: visible when signed in">Draft 🔒</a> <a href="https://iclr.cc">ICLR 2027</a></nav>
+</article>
+<article class="card">
+  <header><span class="id">02</span><span class="kind">Paper</span><span class="stage">Drafted</span></header>
+  <h3>Spike detection on implant-class hardware</h3>
+  <div class="prow"><div class="bar" role="progressbar" aria-label="Spike detection on implant-class hardware" aria-valuemin="0" aria-valuemax="100" aria-valuenow="25"><span style="width:25.0%"></span></div><span class="pnum">25%</span><span class="pcount">1/4</span></div>
+  <div class="venue"><span class="vlabel">Target</span><span class="tier tApp">A++</span><span class="vname">NeurIPS 2027 (inside the BCI paper)</span><span class="vdate">2027-05-15</span><span class="chip">149 d left · est.</span></div><div class="venue"><span class="vlabel">Fallback</span><span class="tier tB">B</span><span class="vname">IEEE BioCAS 2027</span><span class="vdate">2027-06-11</span><span class="chip">176 d left</span></div>
+  <p class="sugg">Best kept as part of the BCI paper; BioCAS is the standalone fallback.</p>
+  <details open><summary>To do · 3</summary><ul class="todo"><li><span class="who cl">Claude</span>Fill the one missing citation</li><li><span class="who me">You</span>Private task</li><li><span class="who cl">Claude</span>Fold into the BCI cluster paper as the hardware section</li></ul></details>
+  <details><summary>Done · 1</summary><ul class="done"><li>Draft</li></ul></details>
+  <nav class="links"><a href="https://github.com/sandeepvijayarao09/spike-edge">Code</a> <a href="https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/02-spike-edge/NOTES.md" title="Private: visible when signed in">Notes 🔒</a> <a href="https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/02-spike-edge/main.pdf" title="Private: visible when signed in">Draft 🔒</a> <a href="https://ieee-biocas.org">BioCAS 2027</a></nav>
+</article>
+<article class="card">
+  <header><span class="id">P2</span><span class="kind">Patent</span><span class="stage">Draft ready</span></header>
+  <h3>Patent filing 2</h3>
+  <div class="prow"><div class="bar" role="progressbar" aria-label="Patent filing 2" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><span style="width:50.0%"></span></div><span class="pnum">50%</span><span class="pcount">2/4</span></div>
+  
+  <p class="note">Details kept private until filing.</p>
+  
+  
+  
+</article>
+<article class="card">
+  <header><span class="id">P1</span><span class="kind">Patent</span><span class="stage">On hold</span></header>
+  <h3>Patent filing 1</h3>
+  <div class="prow"><div class="bar" role="progressbar" aria-label="Patent filing 1" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><span style="width:50.0%"></span></div><span class="pnum">50%</span><span class="pcount">2/4</span></div>
+  
+  <p class="note">Details kept private until filing.</p>
+  
+  
+  
+</article>
+<article class="card">
+  <header><span class="id">P3</span><span class="kind">Patent</span><span class="stage">Not filing</span></header>
+  <h3>Patent filing 3</h3>
+  <div class="prow"><div class="bar" role="progressbar" aria-label="Patent filing 3" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"><span style="width:100.0%"></span></div><span class="pnum">100%</span><span class="pcount">1/1</span></div>
+  
+  <p class="note">Details kept private until filing.</p>
+  
+  
+  
+</article>
+<article class="card">
+  <header><span class="id">ADMIN</span><span class="kind">Tasks</span><span class="stage">Open</span></header>
+  <h3>Author tasks</h3>
+  <div class="prow"><div class="bar" role="progressbar" aria-label="Author tasks" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span style="width:0.0%"></span></div><span class="pnum">0%</span><span class="pcount">0/5</span></div>
+  
+  
+  <details open><summary>To do · 5</summary><ul class="todo"><li><span class="who me">You</span>One professor email - arXiv endorsement + research HPC allocation + ARR contributor</li><li><span class="who me">You</span>Student-status proof for SRW</li><li><span class="who me">You</span>Private task</li><li><span class="who me">You</span>Private task</li><li><span class="who me">You</span>Byline: Sandeep Vijayarao or full name</li></ul></details>
+  
+  
+</article></div>
+<h2>Venue levels</h2>
+<ul class="legend"><li><span class="tier tApp">A++</span>Flagship main track (NeurIPS, ICML, ICLR, ACL, EMNLP)</li><li><span class="tier tAp">A+</span>Archival track at an A* venue, or emerging top venue (SIGIR Repro, Findings, NeurIPS E&amp;D, COLM)</li><li><span class="tier tA">A</span>Strong journal or domain flagship (TMLR, EMBC)</li><li><span class="tier tB">B</span>Solid specialty conference or archival student workshop (BioCAS, NAACL SRW)</li><li><span class="tier tC">C</span>Non-archival workshop</li></ul>
+<footer>Updated 2026-12-17 · rebuilt automatically on every change and daily. Links marked 🔒 open the private workspace and need you to be signed in to GitHub. Results, claims and patent details are deliberately not shown here.</footer>
+</main></body></html>
