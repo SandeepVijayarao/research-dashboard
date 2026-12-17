@@ -3,10 +3,10 @@
  "owner": "Sandeep Vijayarao",
  "goal": "Research Scientist / Engineer roles at frontier labs; graduating May 2027",
  "strategy": "Submit each paper to an A++ venue first; if rejected, cascade to the A+ fallback (one venue at a time).",
- "overall": 0.3721,
- "tasks_done": 25,
- "tasks_total": 76,
- "open_mine": 27,
+ "overall": 0.378,
+ "tasks_done": 26,
+ "tasks_total": 78,
+ "open_mine": 28,
  "open_claude": 24,
  "tiers": {
   "A++": "Flagship main track (NeurIPS, ICML, ICLR, ACL, EMNLP)",
@@ -22,9 +22,9 @@
    "kind": "paper",
    "title": "GUI grounding evaluation (layout-disjoint splits)",
    "stage": "Upgrading for A++",
-   "progress": 0.1111,
-   "done": 1,
-   "total": 9,
+   "progress": 0.1818,
+   "done": 2,
+   "total": 11,
    "target": {
     "venue": "ICML 2027",
     "tier": "A++",
@@ -42,10 +42,6 @@
    "early": null,
    "todo": [
     [
-     "Inventory existing code",
-     "claude"
-    ],
-    [
      "Add two more VLM families (different architecture and size)",
      "claude"
     ],
@@ -56,6 +52,14 @@
     [
      "More LoRA seeds and confidence intervals",
      "claude"
+    ],
+    [
+     "Layout-family count curve (train on 2/4/6/8 families)",
+     "claude"
+    ],
+    [
+     "Approve model and dataset downloads (~15 GB)",
+     "me"
     ],
     [
      "Convert to ICML format and rewrite related work",
@@ -75,7 +79,8 @@
     ]
    ],
    "completed": [
-    "First draft (ICLR workshop format)"
+    "First draft (ICLR workshop format)",
+    "Inventory existing code"
    ],
    "suggestions": [
     "Strongest effect size in the portfolio; a second model family and a real-app benchmark are what move it from workshop to main track."
@@ -89,6 +94,10 @@
     {
      "name": "draft",
      "url": "https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/07-screenshot-ui-grounding/main.pdf"
+    },
+    {
+     "name": "plan",
+     "url": "https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/07-screenshot-ui-grounding/PLAN-ICML.md"
     }
    ],
    "references": [
