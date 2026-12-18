@@ -3,11 +3,11 @@
  "owner": "Sandeep Vijayarao",
  "goal": "Research Scientist / Engineer roles at frontier labs; graduating May 2027",
  "strategy": "Submit each paper to an A++ venue first; if rejected, cascade to the A+ fallback (one venue at a time).",
- "overall": 0.4644,
- "tasks_done": 41,
+ "overall": 0.4708,
+ "tasks_done": 42,
  "tasks_total": 87,
  "open_mine": 27,
- "open_claude": 19,
+ "open_claude": 18,
  "tiers": {
   "A++": "Flagship main track (NeurIPS, ICML, ICLR, ACL, EMNLP)",
   "A+": "Archival track at an A* venue, or emerging top venue (SIGIR Repro, Findings, NeurIPS E&D, COLM)",
@@ -102,8 +102,8 @@
    "kind": "paper",
    "title": "Protein LM benchmark audit (grouped test sets)",
    "stage": "Draft revised after mock review; round-2 experiments queued",
-   "progress": 0.6923,
-   "done": 9,
+   "progress": 0.7692,
+   "done": 10,
    "total": 13,
    "target": {
     "venue": "ICML 2027",
@@ -121,10 +121,6 @@
    },
    "early": null,
    "todo": [
-    [
-     "Reviewer follow-up - scale the S diagnostic across all 217 ProteinGym assays (job 12710347",
-     "claude"
-    ],
     [
      "Reviewer follow-up - zero-shot ESM-2 baselines and the missing 650M cells (job 12710323)",
      "claude"
@@ -147,7 +143,8 @@
     "Larger ESM-2 models (35M x3",
     "Extend the shortcut audit to ProteinGym Mega-scale (64 assays",
     "Convert to ICML format and rewrite related work",
-    "Mock review and revision (round 1 done; 3 factual errors fixed)"
+    "Mock review and revision (round 1 done; 3 factual errors fixed)",
+    "Reviewer follow-up - scale the S diagnostic across all 215 ProteinGym assays"
    ],
    "suggestions": [
     "Mock review scored it 5/10 (just below acceptance) and the blocking items are nearly all zero-GPU analyses; doing them should move it to a 7."
