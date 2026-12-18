@@ -760,7 +760,20 @@
    "suggestions": [],
    "repo": null,
    "private_links": [],
-   "references": []
+   "references": [
+    {
+     "name": "NEU HPC: my running jobs",
+     "url": "https://ood.explorer.northeastern.edu/pun/sys/dashboard/activejobs"
+    },
+    {
+     "name": "NEU HPC: dashboard",
+     "url": "https://ood.explorer.northeastern.edu"
+    },
+    {
+     "name": "NEU Research Computing",
+     "url": "https://rc.northeastern.edu"
+    }
+   ]
   }
  ]
 }
