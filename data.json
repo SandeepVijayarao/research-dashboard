@@ -3,9 +3,9 @@
  "owner": "Sandeep Vijayarao",
  "goal": "Research Scientist / Engineer roles at frontier labs; graduating May 2027",
  "strategy": "Submit each paper to an A++ venue first; if rejected, cascade to the A+ fallback (one venue at a time).",
- "overall": 0.3932,
- "tasks_done": 28,
- "tasks_total": 78,
+ "overall": 0.4013,
+ "tasks_done": 29,
+ "tasks_total": 79,
  "open_mine": 27,
  "open_claude": 23,
  "tiers": {
@@ -106,9 +106,9 @@
    "kind": "paper",
    "title": "Protein LM benchmark audit (grouped test sets)",
    "stage": "Upgrading for A++",
-   "progress": 0.125,
-   "done": 1,
-   "total": 8,
+   "progress": 0.2222,
+   "done": 2,
+   "total": 9,
    "target": {
     "venue": "ICML 2027",
     "tier": "A++",
@@ -126,7 +126,7 @@
    "early": null,
    "todo": [
     [
-     "Approve download of TAPE data (1.8 MB) and extra benchmark data",
+     "Approve downloads (TAPE 1.8 MB",
      "me"
     ],
     [
@@ -155,7 +155,8 @@
     ]
    ],
    "completed": [
-    "First draft (ICLR workshop format)"
+    "First draft (ICLR workshop format)",
+    "Inventory and ICML upgrade plan"
    ],
    "suggestions": [
     "The clean \"benchmark beaten by a predictor that ignores mutations\" finding generalises if other grouped benchmarks show the same flaw."
@@ -169,6 +170,10 @@
     {
      "name": "draft",
      "url": "https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/08-protein-lm-shortcuts/main.pdf"
+    },
+    {
+     "name": "plan",
+     "url": "https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/08-protein-lm-shortcuts/PLAN-ICML.md"
     }
    ],
    "references": [
