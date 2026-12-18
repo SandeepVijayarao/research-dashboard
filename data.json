@@ -3,11 +3,11 @@
  "owner": "Sandeep Vijayarao",
  "goal": "Research Scientist / Engineer roles at frontier labs; graduating May 2027",
  "strategy": "Submit each paper to an A++ venue first; if rejected, cascade to the A+ fallback (one venue at a time).",
- "overall": 0.4732,
- "tasks_done": 46,
+ "overall": 0.4844,
+ "tasks_done": 48,
  "tasks_total": 92,
  "open_mine": 27,
- "open_claude": 19,
+ "open_claude": 17,
  "tiers": {
   "A++": "Flagship main track (NeurIPS, ICML, ICLR, ACL, EMNLP)",
   "A+": "Archival track at an A* venue, or emerging top venue (SIGIR Repro, Findings, NeurIPS E&D, COLM)",
@@ -21,9 +21,9 @@
    "id": "07",
    "kind": "paper",
    "title": "GUI grounding evaluation (layout-disjoint splits)",
-   "stage": "Mock review done (5/10); verified corrections applied, round-2 experiments queued",
-   "progress": 0.7143,
-   "done": 10,
+   "stage": "Qwen ScreenSpot result in (-51 points); vocabulary-control job running",
+   "progress": 0.7857,
+   "done": 11,
    "total": 14,
    "target": {
     "venue": "ICML 2027",
@@ -46,10 +46,6 @@
      "claude"
     ],
     [
-     "Qwen LoRA on ScreenSpot-v2 (job 12703252)",
-     "claude"
-    ],
-    [
      "Rewrite in your own words and complete the LLM-use statement",
      "me"
     ],
@@ -68,7 +64,8 @@
     "Layout-family count curve (train on 2/4/6/8 families)",
     "Approve model and dataset downloads (~15 GB)",
     "Convert to ICML format and rewrite related work",
-    "Mock review round 1 and verified corrections"
+    "Mock review round 1 and verified corrections",
+    "Qwen LoRA on ScreenSpot-v2 - 29.1% against 80.4% zero-shot (job 12703252)"
    ],
    "suggestions": [
     "Mock review scored it 5/10. The reviewer's two blocking items - the layout/vocabulary confound and the missing ScreenSpot cells - are both queued on the cluster; the headline result survived verification intact."
@@ -103,9 +100,9 @@
    "id": "08",
    "kind": "paper",
    "title": "Protein LM benchmark audit (grouped test sets)",
-   "stage": "Round-2 review corrections in; round-3 experiments queued",
-   "progress": 0.75,
-   "done": 12,
+   "stage": "All round-2 cells collected; round-3 experiments queued",
+   "progress": 0.8125,
+   "done": 13,
    "total": 16,
    "target": {
     "venue": "ICML 2027",
@@ -123,10 +120,6 @@
    },
    "early": null,
    "todo": [
-    [
-     "Reviewer follow-up - 650M TAPE seeds (done; Mega-scale 650M still running",
-     "claude"
-    ],
     [
      "Round-3 experiments - label-free ladder rung",
      "claude"
@@ -152,6 +145,7 @@
     "Mock review and revision (round 1 done; 3 factual errors fixed)",
     "Reviewer follow-up - scale the S diagnostic across all 215 ProteinGym assays",
     "Reviewer follow-up - zero-shot ESM-2 baselines (8 runs",
+    "Reviewer follow-up - 650M TAPE and Mega-scale seeds (job 12710323)",
     "Mock review round 2 (4/10) and verified corrections"
    ],
    "suggestions": [
