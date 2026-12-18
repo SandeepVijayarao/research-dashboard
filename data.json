@@ -3,11 +3,11 @@
  "owner": "Sandeep Vijayarao",
  "goal": "Research Scientist / Engineer roles at frontier labs; graduating May 2027",
  "strategy": "Submit each paper to an A++ venue first; if rejected, cascade to the A+ fallback (one venue at a time).",
- "overall": 0.4762,
- "tasks_done": 45,
- "tasks_total": 90,
+ "overall": 0.4732,
+ "tasks_done": 46,
+ "tasks_total": 92,
  "open_mine": 27,
- "open_claude": 18,
+ "open_claude": 19,
  "tiers": {
   "A++": "Flagship main track (NeurIPS, ICML, ICLR, ACL, EMNLP)",
   "A+": "Archival track at an A* venue, or emerging top venue (SIGIR Repro, Findings, NeurIPS E&D, COLM)",
@@ -103,10 +103,10 @@
    "id": "08",
    "kind": "paper",
    "title": "Protein LM benchmark audit (grouped test sets)",
-   "stage": "Zero-shot control written in; waiting on the last 650M cells",
-   "progress": 0.7857,
-   "done": 11,
-   "total": 14,
+   "stage": "Round-2 review corrections in; round-3 experiments queued",
+   "progress": 0.75,
+   "done": 12,
+   "total": 16,
    "target": {
     "venue": "ICML 2027",
     "tier": "A++",
@@ -124,7 +124,11 @@
    "early": null,
    "todo": [
     [
-     "Reviewer follow-up - 650M seeds and Mega-scale 650M (job 12710323)",
+     "Reviewer follow-up - 650M TAPE seeds (done; Mega-scale 650M still running",
+     "claude"
+    ],
+    [
+     "Round-3 experiments - label-free ladder rung",
      "claude"
     ],
     [
@@ -147,7 +151,8 @@
     "Convert to ICML format and rewrite related work",
     "Mock review and revision (round 1 done; 3 factual errors fixed)",
     "Reviewer follow-up - scale the S diagnostic across all 215 ProteinGym assays",
-    "Reviewer follow-up - zero-shot ESM-2 baselines (8 runs"
+    "Reviewer follow-up - zero-shot ESM-2 baselines (8 runs",
+    "Mock review round 2 (4/10) and verified corrections"
    ],
    "suggestions": [
     "Mock review scored it 5/10 (just below acceptance) and the blocking items are nearly all zero-GPU analyses; doing them should move it to a 7."
