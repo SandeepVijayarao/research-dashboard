@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17",
+ "generated": "2026-12-18",
  "owner": "Sandeep Vijayarao",
  "goal": "Research Scientist / Engineer roles at frontier labs; graduating May 2027",
  "strategy": "Submit each paper to an A++ venue first; if rejected, cascade to the A+ fallback (one venue at a time).",
@@ -30,14 +30,14 @@
     "tier": "A++",
     "deadline": "2027-01-22",
     "estimated": false,
-    "days": 36
+    "days": 35
    },
    "fallback": {
     "venue": "NeurIPS 2027 Evaluations & Datasets",
     "tier": "A+",
     "deadline": "2027-05-03",
     "estimated": true,
-    "days": 137
+    "days": 136
    },
    "early": null,
    "todo": [
@@ -117,14 +117,14 @@
     "tier": "A++",
     "deadline": "2027-01-22",
     "estimated": false,
-    "days": 36
+    "days": 35
    },
    "fallback": {
     "venue": "NeurIPS 2027 Evaluations & Datasets",
     "tier": "A+",
     "deadline": "2027-05-03",
     "estimated": true,
-    "days": 137
+    "days": 136
    },
    "early": null,
    "todo": [
@@ -194,14 +194,14 @@
     "tier": "A+",
     "deadline": "2027-02-04",
     "estimated": false,
-    "days": 49
+    "days": 48
    },
    "fallback": {
     "venue": "ECIR 2028 Reproducibility track",
     "tier": "A",
     "deadline": "2027-10-01",
     "estimated": true,
-    "days": 288
+    "days": 287
    },
    "early": null,
    "todo": [
@@ -278,21 +278,21 @@
     "tier": "A++",
     "deadline": "2027-05-25",
     "estimated": true,
-    "days": 159
+    "days": 158
    },
    "fallback": {
     "venue": "EMNLP 2027 Findings (same submission) or COLM",
     "tier": "A+",
     "deadline": "2027-05-25",
     "estimated": true,
-    "days": 159
+    "days": 158
    },
    "early": {
     "venue": "NAACL 2027 SRW (non-archival)",
     "tier": "B",
     "deadline": "2027-01-11",
     "estimated": false,
-    "days": 25
+    "days": 24
    },
    "todo": [
     [
@@ -381,7 +381,7 @@
     "tier": "A++",
     "deadline": "2027-05-15",
     "estimated": true,
-    "days": 149
+    "days": 148
    },
    "fallback": {
     "venue": "TMLR",
@@ -395,7 +395,7 @@
     "tier": "A",
     "deadline": "2027-01-24",
     "estimated": false,
-    "days": 38
+    "days": 37
    },
    "todo": [
     [
@@ -470,21 +470,21 @@
     "tier": "A++",
     "deadline": "2027-05-25",
     "estimated": true,
-    "days": 159
+    "days": 158
    },
    "fallback": {
     "venue": "COLM 2027",
     "tier": "A+",
     "deadline": "2027-03-31",
     "estimated": true,
-    "days": 104
+    "days": 103
    },
    "early": {
     "venue": "NAACL 2027 SRW (non-archival)",
     "tier": "B",
     "deadline": "2027-01-11",
     "estimated": false,
-    "days": 25
+    "days": 24
    },
    "todo": [
     [
@@ -552,7 +552,7 @@
     "tier": "A+",
     "deadline": "2027-05-03",
     "estimated": true,
-    "days": 137
+    "days": 136
    },
    "fallback": {
     "venue": "TMLR",
@@ -566,7 +566,7 @@
     "tier": "C",
     "deadline": "2027-02-01",
     "estimated": false,
-    "days": 46
+    "days": 45
    },
    "todo": [
     [
@@ -619,14 +619,14 @@
     "tier": "A++",
     "deadline": "2027-05-15",
     "estimated": true,
-    "days": 149
+    "days": 148
    },
    "fallback": {
     "venue": "IEEE BioCAS 2027",
     "tier": "B",
     "deadline": "2027-06-11",
     "estimated": false,
-    "days": 176
+    "days": 175
    },
    "early": null,
    "todo": [
