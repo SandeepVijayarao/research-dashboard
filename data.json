@@ -3,11 +3,11 @@
  "owner": "Sandeep Vijayarao",
  "goal": "Research Scientist / Engineer roles at frontier labs; graduating May 2027",
  "strategy": "Submit each paper to an A++ venue first; if rejected, cascade to the A+ fallback (one venue at a time).",
- "overall": 0.4269,
- "tasks_done": 34,
- "tasks_total": 84,
+ "overall": 0.4673,
+ "tasks_done": 40,
+ "tasks_total": 85,
  "open_mine": 27,
- "open_claude": 23,
+ "open_claude": 18,
  "tiers": {
   "A++": "Flagship main track (NeurIPS, ICML, ICLR, ACL, EMNLP)",
   "A+": "Archival track at an A* venue, or emerging top venue (SIGIR Repro, Findings, NeurIPS E&D, COLM)",
@@ -21,10 +21,10 @@
    "id": "07",
    "kind": "paper",
    "title": "GUI grounding evaluation (layout-disjoint splits)",
-   "stage": "Experiments running (E1-E6)",
-   "progress": 0.3636,
-   "done": 4,
-   "total": 11,
+   "stage": "E1/E2/E4/E5/E6 in; Qwen fine-tune (E3) running",
+   "progress": 0.6667,
+   "done": 8,
+   "total": 12,
    "target": {
     "venue": "ICML 2027",
     "tier": "A++",
@@ -42,19 +42,7 @@
    "early": null,
    "todo": [
     [
-     "Add two more VLM families (different architecture and size)",
-     "claude"
-    ],
-    [
-     "Evaluate on a real-app grounding benchmark",
-     "claude"
-    ],
-    [
-     "More LoRA seeds and confidence intervals",
-     "claude"
-    ],
-    [
-     "Convert to ICML format and rewrite related work",
+     "Second model family (Qwen2.5-VL-3B LoRA) - running on the cluster",
      "claude"
     ],
     [
@@ -73,8 +61,12 @@
    "completed": [
     "First draft (ICLR workshop format)",
     "Inventory existing code",
+    "Larger backbone (SmolVLM-500M) and GUI-specialist control (ShowUI-2B)",
+    "Evaluate on a real-app grounding benchmark (ScreenSpot-v2)",
+    "More LoRA seeds and confidence intervals",
     "Layout-family count curve (train on 2/4/6/8 families)",
-    "Approve model and dataset downloads (~15 GB)"
+    "Approve model and dataset downloads (~15 GB)",
+    "Convert to ICML format and rewrite related work"
    ],
    "suggestions": [
     "Strongest effect size in the portfolio; a second model family and a real-app benchmark are what move it from workshop to main track."
@@ -109,9 +101,9 @@
    "id": "08",
    "kind": "paper",
    "title": "Protein LM benchmark audit (grouped test sets)",
-   "stage": "Experiments running on NEU cluster",
-   "progress": 0.5455,
-   "done": 6,
+   "stage": "All experiments in; ICML draft written, mock review running",
+   "progress": 0.7273,
+   "done": 8,
    "total": 11,
    "target": {
     "venue": "ICML 2027",
@@ -129,14 +121,6 @@
    },
    "early": null,
    "todo": [
-    [
-     "Extend the shortcut audit to 3-4 more grouped benchmarks",
-     "claude"
-    ],
-    [
-     "Convert to ICML format and rewrite related work",
-     "claude"
-    ],
     [
      "Mock review and revision",
      "claude"
@@ -156,7 +140,9 @@
     "Approve downloads (TAPE 1.8 MB",
     "Check TAPE's own evaluation code",
     "Run the 12 missing seed runs",
-    "Larger ESM-2 models (35M x3"
+    "Larger ESM-2 models (35M x3",
+    "Extend the shortcut audit to ProteinGym Mega-scale (64 assays",
+    "Convert to ICML format and rewrite related work"
    ],
    "suggestions": [
     "The clean \"benchmark beaten by a predictor that ignores mutations\" finding generalises if other grouped benchmarks show the same flaw."
