@@ -82,6 +82,10 @@
    "repo": "https://github.com/sandeepvijayarao09/screenshot-ui-grounding",
    "private_links": [
     {
+     "name": "full end-to-end page",
+     "url": "https://github.com/SandeepVijayarao/research-pipeline/blob/main/docs/stories/07.md"
+    },
+    {
      "name": "notes",
      "url": "https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/07-screenshot-ui-grounding/NOTES.md"
     },
@@ -162,6 +166,10 @@
    "repo": "https://github.com/sandeepvijayarao09/protein-lm-distributed-finetune",
    "private_links": [
     {
+     "name": "full end-to-end page",
+     "url": "https://github.com/SandeepVijayarao/research-pipeline/blob/main/docs/stories/08.md"
+    },
+    {
      "name": "notes",
      "url": "https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/08-protein-lm-shortcuts/NOTES.md"
     },
@@ -241,6 +249,10 @@
    ],
    "repo": "https://github.com/sandeepvijayarao09/rag-from-scratch",
    "private_links": [
+    {
+     "name": "full end-to-end page",
+     "url": "https://github.com/SandeepVijayarao/research-pipeline/blob/main/docs/stories/05.md"
+    },
     {
      "name": "notes",
      "url": "https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/05-rag-from-scratch/NOTES.md"
@@ -332,6 +344,10 @@
    ],
    "repo": "https://github.com/sandeepvijayarao09/dual-llm-system",
    "private_links": [
+    {
+     "name": "full end-to-end page",
+     "url": "https://github.com/SandeepVijayarao/research-pipeline/blob/main/docs/stories/03.md"
+    },
     {
      "name": "notes",
      "url": "https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/03-dual-llm-router/NOTES.md"
@@ -430,6 +446,10 @@
    "repo": "https://github.com/sandeepvijayarao09/closed-loop-bps",
    "private_links": [
     {
+     "name": "full end-to-end page",
+     "url": "https://github.com/SandeepVijayarao/research-pipeline/blob/main/docs/stories/01.md"
+    },
+    {
      "name": "notes",
      "url": "https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/01-closed-loop-bps/NOTES.md"
     },
@@ -516,6 +536,10 @@
    "repo": "https://github.com/sandeepvijayarao09/DeviceControlSlm",
    "private_links": [
     {
+     "name": "full end-to-end page",
+     "url": "https://github.com/SandeepVijayarao/research-pipeline/blob/main/docs/stories/04.md"
+    },
+    {
      "name": "notes",
      "url": "https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/04-device-control-slm/NOTES.md"
     },
@@ -591,6 +615,10 @@
    "repo": "https://github.com/sandeepvijayarao09/vllm-quant-bench",
    "private_links": [
     {
+     "name": "full end-to-end page",
+     "url": "https://github.com/SandeepVijayarao/research-pipeline/blob/main/docs/stories/06.md"
+    },
+    {
      "name": "notes",
      "url": "https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/06-vllm-quant-bench/NOTES.md"
     },
@@ -652,6 +680,10 @@
    "repo": "https://github.com/sandeepvijayarao09/spike-edge",
    "private_links": [
     {
+     "name": "full end-to-end page",
+     "url": "https://github.com/SandeepVijayarao/research-pipeline/blob/main/docs/stories/02.md"
+    },
+    {
      "name": "notes",
      "url": "https://github.com/SandeepVijayarao/research-pipeline/blob/main/papers/02-spike-edge/NOTES.md"
     },
@@ -682,8 +714,13 @@
    "completed": [],
    "suggestions": [],
    "repo": null,
-   "private_links": [],
-   "references": []
+   "references": [],
+   "private_links": [
+    {
+     "name": "full end-to-end page",
+     "url": "https://github.com/SandeepVijayarao/research-pipeline/blob/main/docs/stories/P2.md"
+    }
+   ]
   },
   {
    "id": "P1",
@@ -700,8 +737,13 @@
    "completed": [],
    "suggestions": [],
    "repo": null,
-   "private_links": [],
-   "references": []
+   "references": [],
+   "private_links": [
+    {
+     "name": "full end-to-end page",
+     "url": "https://github.com/SandeepVijayarao/research-pipeline/blob/main/docs/stories/P1.md"
+    }
+   ]
   },
   {
    "id": "P3",
@@ -718,8 +760,13 @@
    "completed": [],
    "suggestions": [],
    "repo": null,
-   "private_links": [],
-   "references": []
+   "references": [],
+   "private_links": [
+    {
+     "name": "full end-to-end page",
+     "url": "https://github.com/SandeepVijayarao/research-pipeline/blob/main/docs/stories/P3.md"
+    }
+   ]
   },
   {
    "id": "ADMIN",
