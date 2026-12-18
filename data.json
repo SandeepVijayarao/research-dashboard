@@ -3,9 +3,9 @@
  "owner": "Sandeep Vijayarao",
  "goal": "Research Scientist / Engineer roles at frontier labs; graduating May 2027",
  "strategy": "Submit each paper to an A++ venue first; if rejected, cascade to the A+ fallback (one venue at a time).",
- "overall": 0.4673,
- "tasks_done": 40,
- "tasks_total": 85,
+ "overall": 0.4692,
+ "tasks_done": 41,
+ "tasks_total": 86,
  "open_mine": 27,
  "open_claude": 18,
  "tiers": {
@@ -101,10 +101,10 @@
    "id": "08",
    "kind": "paper",
    "title": "Protein LM benchmark audit (grouped test sets)",
-   "stage": "All experiments in; ICML draft written, mock review running",
-   "progress": 0.7273,
-   "done": 8,
-   "total": 11,
+   "stage": "All experiments in; ICML draft revised after mock review",
+   "progress": 0.75,
+   "done": 9,
+   "total": 12,
    "target": {
     "venue": "ICML 2027",
     "tier": "A++",
@@ -122,7 +122,7 @@
    "early": null,
    "todo": [
     [
-     "Mock review and revision",
+     "Reviewer follow-ups - zero-shot ESM-2 baseline",
      "claude"
     ],
     [
@@ -142,10 +142,11 @@
     "Run the 12 missing seed runs",
     "Larger ESM-2 models (35M x3",
     "Extend the shortcut audit to ProteinGym Mega-scale (64 assays",
-    "Convert to ICML format and rewrite related work"
+    "Convert to ICML format and rewrite related work",
+    "Mock review and revision (round 1 done; 3 factual errors fixed)"
    ],
    "suggestions": [
-    "The clean \"benchmark beaten by a predictor that ignores mutations\" finding generalises if other grouped benchmarks show the same flaw."
+    "Mock review scored it 5/10 (just below acceptance) and the blocking items are nearly all zero-GPU analyses; doing them should move it to a 7."
    ],
    "repo": "https://github.com/sandeepvijayarao09/protein-lm-distributed-finetune",
    "private_links": [
