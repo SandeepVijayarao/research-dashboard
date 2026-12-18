@@ -3,10 +3,10 @@
  "owner": "Sandeep Vijayarao",
  "goal": "Research Scientist / Engineer roles at frontier labs; graduating May 2027",
  "strategy": "Submit each paper to an A++ venue first; if rejected, cascade to the A+ fallback (one venue at a time).",
- "overall": 0.4013,
- "tasks_done": 29,
- "tasks_total": 79,
- "open_mine": 27,
+ "overall": 0.4161,
+ "tasks_done": 31,
+ "tasks_total": 80,
+ "open_mine": 26,
  "open_claude": 23,
  "tiers": {
   "A++": "Flagship main track (NeurIPS, ICML, ICLR, ACL, EMNLP)",
@@ -105,10 +105,10 @@
    "id": "08",
    "kind": "paper",
    "title": "Protein LM benchmark audit (grouped test sets)",
-   "stage": "Upgrading for A++",
-   "progress": 0.2222,
-   "done": 2,
-   "total": 9,
+   "stage": "Experiments running on NEU cluster",
+   "progress": 0.4,
+   "done": 4,
+   "total": 10,
    "target": {
     "venue": "ICML 2027",
     "tier": "A++",
@@ -125,10 +125,6 @@
    },
    "early": null,
    "todo": [
-    [
-     "Approve downloads (TAPE 1.8 MB",
-     "me"
-    ],
     [
      "Run the 12 missing seed runs",
      "claude"
@@ -156,7 +152,9 @@
    ],
    "completed": [
     "First draft (ICLR workshop format)",
-    "Inventory and ICML upgrade plan"
+    "Inventory and ICML upgrade plan",
+    "Approve downloads (TAPE 1.8 MB",
+    "Check TAPE's own evaluation code"
    ],
    "suggestions": [
     "The clean \"benchmark beaten by a predictor that ignores mutations\" finding generalises if other grouped benchmarks show the same flaw."
