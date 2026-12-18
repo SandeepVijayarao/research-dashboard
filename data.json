@@ -3,9 +3,9 @@
  "owner": "Sandeep Vijayarao",
  "goal": "Research Scientist / Engineer roles at frontier labs; graduating May 2027",
  "strategy": "Submit each paper to an A++ venue first; if rejected, cascade to the A+ fallback (one venue at a time).",
- "overall": 0.4708,
- "tasks_done": 42,
- "tasks_total": 87,
+ "overall": 0.4762,
+ "tasks_done": 45,
+ "tasks_total": 90,
  "open_mine": 27,
  "open_claude": 18,
  "tiers": {
@@ -21,10 +21,10 @@
    "id": "07",
    "kind": "paper",
    "title": "GUI grounding evaluation (layout-disjoint splits)",
-   "stage": "E1/E2/E4/E5/E6 in; Qwen fine-tune (E3) running",
-   "progress": 0.6667,
-   "done": 8,
-   "total": 12,
+   "stage": "Mock review done (5/10); verified corrections applied, round-2 experiments queued",
+   "progress": 0.7143,
+   "done": 10,
+   "total": 14,
    "target": {
     "venue": "ICML 2027",
     "tier": "A++",
@@ -42,11 +42,11 @@
    "early": null,
    "todo": [
     [
-     "Second model family (Qwen2.5-VL-3B LoRA) - running on the cluster",
+     "Reviewer follow-up - vocabulary-controlled held-out split",
      "claude"
     ],
     [
-     "Mock review and revision",
+     "Qwen LoRA on ScreenSpot-v2 (job 12703252)",
      "claude"
     ],
     [
@@ -62,14 +62,16 @@
     "First draft (ICLR workshop format)",
     "Inventory existing code",
     "Larger backbone (SmolVLM-500M) and GUI-specialist control (ShowUI-2B)",
+    "Second model family (Qwen2.5-VL-3B LoRA)",
     "Evaluate on a real-app grounding benchmark (ScreenSpot-v2)",
     "More LoRA seeds and confidence intervals",
     "Layout-family count curve (train on 2/4/6/8 families)",
     "Approve model and dataset downloads (~15 GB)",
-    "Convert to ICML format and rewrite related work"
+    "Convert to ICML format and rewrite related work",
+    "Mock review round 1 and verified corrections"
    ],
    "suggestions": [
-    "Strongest effect size in the portfolio; a second model family and a real-app benchmark are what move it from workshop to main track."
+    "Mock review scored it 5/10. The reviewer's two blocking items - the layout/vocabulary confound and the missing ScreenSpot cells - are both queued on the cluster; the headline result survived verification intact."
    ],
    "repo": "https://github.com/sandeepvijayarao09/screenshot-ui-grounding",
    "private_links": [
@@ -101,10 +103,10 @@
    "id": "08",
    "kind": "paper",
    "title": "Protein LM benchmark audit (grouped test sets)",
-   "stage": "Draft revised after mock review; round-2 experiments queued",
-   "progress": 0.7692,
-   "done": 10,
-   "total": 13,
+   "stage": "Zero-shot control written in; waiting on the last 650M cells",
+   "progress": 0.7857,
+   "done": 11,
+   "total": 14,
    "target": {
     "venue": "ICML 2027",
     "tier": "A++",
@@ -122,7 +124,7 @@
    "early": null,
    "todo": [
     [
-     "Reviewer follow-up - zero-shot ESM-2 baselines and the missing 650M cells (job 12710323)",
+     "Reviewer follow-up - 650M seeds and Mega-scale 650M (job 12710323)",
      "claude"
     ],
     [
@@ -144,7 +146,8 @@
     "Extend the shortcut audit to ProteinGym Mega-scale (64 assays",
     "Convert to ICML format and rewrite related work",
     "Mock review and revision (round 1 done; 3 factual errors fixed)",
-    "Reviewer follow-up - scale the S diagnostic across all 215 ProteinGym assays"
+    "Reviewer follow-up - scale the S diagnostic across all 215 ProteinGym assays",
+    "Reviewer follow-up - zero-shot ESM-2 baselines (8 runs"
    ],
    "suggestions": [
     "Mock review scored it 5/10 (just below acceptance) and the blocking items are nearly all zero-GPU analyses; doing them should move it to a 7."
